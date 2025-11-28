@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Etichetta, ovvero la creazione dell'icona della tab del sito -->
+    <title>FakeApp</title>
+    <LINK rel="icon"   type="image/ico"  href="img/favicon.ico">
+
+        <!-- collegamento al foglio di stile, quello css-->
+<link rel="stylesheet" type="text/css" href="style.css">
+
+
+
+<!-- collegamento a buttstrapicon per l'icona del tasto invio-->
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<!-- INTESTAZIONE, tutta la parte alta del sito, con tag HEADER   -->
+ <header>
+   <div class="header-left">
+      <img src="img/contact-pic.jpg" alt="contact-pic.jpg">
+    <div class="contact-info">
+      <h3>Giovanna</h3>
+      <p>Online </p>
+      </div>
+    </div> 
+   <div class="header-right">
+      <i class="bi bi-search"></i>
+      <i class="bi bi-book"></i>
+      <i class="bi bi-three-dots"></i>
+   </div>
+</header>
+
+ 
+<!-- box delle chat, qui si mette un tag generico (div) -->
+
+<div class="chat-box">
+    <div class="chat-row sent">
+        <div class="chat-message">
+           <p>ciao bello, come stai?</p> 
+           <time datetime="24/11/2025 18:00">
+            24/11/2025 18:00          
+           </time>
+        </div>
+     </div>
+<div class="chat-row received">
+        <div class="chat-message">
+           <p>tutto bene, tu?</p> 
+           <time datetime="24/11/2025 18:00">
+            24/11/2025 18:30         
+           </time>
+        </div>
+     </div>
+</div>
+
+<!-- FONDO DELLA PAGINA -->
+
+   <footer>
+      <input type="text" placeholder="Scrivi qui...">
+      <button>
+         <i class="bi bi-send"></i>
+      </button>
+   </footer>
+   
+<!-- collegamento per javascript -->
+
+<script src="script.js"></script>

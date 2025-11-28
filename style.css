@@ -1,0 +1,120 @@
+/* all'inizio del css è bene mettere questa funzione come punto di partenza
+per il posizionamento delle scritte sulla pagina, poi man a mano si modificano
+le varie parti */
+/* l'  *  all'inizio va a indicare questa regola vale per tutti glli elementi */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* qui va a creare lo sfondo per la cima e la fine della pagina */
+header, 
+ footer  {
+    padding: 8px 32px;
+    height: 70px;
+    background-color: beige;
+}
+/* regole di stile della chat */
+/* 100dvh intende il 100% della pagina 
+con calc si va a calcolare tutto lo spazio  totale tra sopra e sotto quindi 70+70 px
+quindi il 100% meno (-) 140px 
+dvh  indica l'adattamento ai vari tipi di schermo */
+
+.chat-box {
+    padding: 32px;
+    height: calc(100dvh - 140px);
+    background-image: url('img/background.jpg');
+    overflow-y: auto;
+}
+/* overflow y indica che in auotmatico la pagina si adatta al riempimento di più box
+si può usare scroll ma in questo caso resterebbe una barra di scroll lateralmente*/
+time{
+    font-size: 11px;
+    color: #aaaaaa;
+}
+
+.chat-row {
+    display: flex;
+    
+    margin-bottom: 32px;
+
+}
+.chat-row.sent {
+justify-content: flex-end;
+}
+
+.chat-box.received {
+justify-content: flex-start;
+}
+/*si imposta la base del primo box di messaggio*/
+.chat-message{
+    padding: 8px;
+    border-radius: 8px;
+    
+    box-shadow: 3px 3px 10px #00000080;
+    /* il primo 3px indica l'orientamento orizzontale, poi vereticale e poi la sfocatura*/
+}
+/* ora si danno le istruzioni al messaggio che sta contenuto nella chat row*/
+/* quello che sta a destra è quello che prende il comando che noi diamo*/
+.chat-row.sent > .chat-message {
+background-color: #d5f9ba;
+}
+
+.chat-row.received > .chat-message {
+background-color: #ffffff;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+/* qui si imposta graficamente la barra di input per scrivere il messaggio */
+input {
+    width: 100%;
+    font-size: 16px;
+    padding: 8px 16px;
+    border:  none;
+    border-radius: 16px;
+}
+/* qui si imposta il tasto dell'invio */
+/* button hover serve a far cambiare colore qualndo ci si passa sopra col mouse */
+button {
+    font-size: 32px;
+    color: red;
+border: none;
+background-color: transparent;
+cursor: pointer;
+}
+button:hover{
+    color: green;
+}
+
+/*  impostare l'inestazione */
+
+header  {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+
+}
+img {
+  width: 50px;
+  height: 50px;  
+  gap: 8px;
+  border-radius: 50px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.header-right {
+    gap: 8px;
+    display: flex;
+    font-size: 21px;
+    color: black;
+}
+
